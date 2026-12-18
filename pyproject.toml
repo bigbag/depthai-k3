@@ -6,10 +6,15 @@ build-backend = "setuptools.build_meta"
 name = "depthai"
 version = "2.34.0.0+k3.2"
 description = "Native DepthAI v2 Python bindings for SpacemiT K3 and Linux riscv64"
+authors = [{name = "Luxonis"}, {name = "Liashkov Pavel (Linux riscv64 port)"}]
 readme = "README.md"
 requires-python = ">=3.11,<3.15"
 dependencies = ["numpy"]
 license-files = ["LICENSE"]
+
+[project.urls]
+Repository = "https://github.com/bigbag/depthai-k3"
+Upstream = "https://github.com/luxonis/depthai-python/tree/v2.34.0.0"
 
 [tool.setuptools]
 packages = []

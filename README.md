@@ -2,7 +2,9 @@
 
 Native **DepthAI v2 Python bindings for Linux riscv64**, including SpacemiT K3. Target systems: Debian 13, Ubuntu 24.04 and Bianbu 4. Supported interpreters: standard GIL-enabled CPython 3.11, 3.12, 3.13 and 3.14. Target camera: Luxonis megaAI with Myriad X and a color sensor on CAM_A. Import as `depthai`. No x86 host, USB forwarding, inference server or vendor-specific compiler is required.
 
-This is an independent build port, not an official Luxonis release. It builds the Python extension from [DepthAI 2.34.0.0](https://pypi.org/project/depthai/2.34.0.0/#files), including the matching depthai-core. It does not install the upstream CLI, C++ SDK, stubs or DepthAI v3. OpenCV integration in the C++ SDK is disabled; use NumPy frames with system OpenCV if needed.
+**Linux riscv64 port:** Liashkov Pavel. **Original SDK:** [Luxonis DepthAI Python v2.34.0.0](https://github.com/luxonis/depthai-python/tree/v2.34.0.0) and [depthai-core](https://github.com/luxonis/depthai-core).
+
+This is an independent build port, not an official Luxonis release. It builds the Python extension from the [upstream source distribution](https://pypi.org/project/depthai/2.34.0.0/#files), including the matching depthai-core. It does not install the upstream CLI, C++ SDK, stubs or DepthAI v3. OpenCV integration in the C++ SDK is disabled; use NumPy frames with system OpenCV if needed.
 
 ## Build on Linux riscv64
 
