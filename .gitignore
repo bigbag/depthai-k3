@@ -1,0 +1,11 @@
+/build/
+/dist/
+*.egg-info/
+.venv*/
+__pycache__/
+.ruff_cache/
+*.so
+*.whl
+*.tgz
+*.tar.xz
+*.part

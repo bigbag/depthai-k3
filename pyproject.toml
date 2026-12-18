@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77", "pybind11==3.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "depthai"
+version = "2.34.0.0+k3.2"
+description = "Native DepthAI v2 Python bindings for SpacemiT K3 and Linux riscv64"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = ["numpy"]
+license-files = ["LICENSE"]
+
+[tool.setuptools]
+packages = []

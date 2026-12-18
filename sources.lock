@@ -1,0 +1,8 @@
+2baf6eb1319bb5919c81467227b4f3fb5631a897b533c25a2be91699d13aef9a sdk.tgz https://files.pythonhosted.org/packages/source/d/depthai/depthai-2.34.0.0.tar.gz
+55a45022ffa62593de2d4f82d7c3777cdf3d9a7e5d7299c17b7990d72b887d8b XLink.tgz https://codeload.github.com/luxonis/XLink/tar.gz/b0be8f9d9d24eac43fbe4ac9313f9afe425c6dba
+e20e6bd8f57e866eaf25a5417f0a38a116e537f1a77ac7b5409ca2b180cec0d5 spdlog.tgz https://codeload.github.com/gabime/spdlog/tar.gz/v1.8.2
+a55319f5ebf264e6a9416f100e65a82fe58c1132b65a9977bb7c486eca5c3dfb FP16.tgz https://codeload.github.com/luxonis/FP16/tar.gz/c911175d2717e562976e606c6e5f799bf40cf94e
+78eac518427fea35bab867bb32297b30c5ff730b6d327b6587597e8d6ba810af libnop.tgz https://codeload.github.com/luxonis/libnop/tar.gz/ab842f51dc2eb13916dc98417c2186b78320ed10
+6f9cb9b0b9bd354e1419f34693e2de538235d06fb7b276d8958fb2042dd8959a ghc_filesystem.tgz https://codeload.github.com/luxonis/filesystem/tar.gz/d29630953f3526b61842d937764f012503a79ec3
+d5aef386f9e0a54c6256b23c4c2f9a1a157dc978813140a374a397c90aee8678 depthai-device-fwp-225b047e49ec5efe1e075ffb71e66979056d4fa9.tar.xz https://artifacts.luxonis.com/artifactory/luxonis-myriad-snapshot-local/depthai-device-side/225b047e49ec5efe1e075ffb71e66979056d4fa9/depthai-device-fwp-225b047e49ec5efe1e075ffb71e66979056d4fa9.tar.xz
+2e7808bb4917c3405a7cc691e94f3a0e38f92025f89cc980aec5dd1488ab2dc3 depthai-bootloader-fwp-0.0.29.tar.xz https://artifacts.luxonis.com/artifactory/luxonis-myriad-release-local/depthai-bootloader/0.0.29/depthai-bootloader-fwp-0.0.29.tar.xz
