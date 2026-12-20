@@ -76,4 +76,4 @@ Reconnect the camera and log in again after any group change. Stop other camera 
 
 ## Distribution
 
-The source port uses the MIT license (see [LICENSE](LICENSE)). Upstream code and dependencies retain their respective notices. No models, SDK archives or firmware binaries are checked into this port. The locally built wheel embeds Luxonis firmware; review the applicable third-party and firmware distribution terms before sharing binaries.
+The Linux riscv64 port uses [MITNC-1.0](LICENSE). Luxonis code retains its [MIT license](LICENSE-MIT). Dependencies retain their own licenses. No models, SDK archives or firmware binaries are checked into this port. The locally built wheel embeds Luxonis firmware; review the applicable third-party and firmware distribution terms before sharing binaries.

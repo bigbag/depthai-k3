@@ -10,7 +10,8 @@ authors = [{name = "Luxonis"}, {name = "Liashkov Pavel (Linux riscv64 port)"}]
 readme = "README.md"
 requires-python = ">=3.11,<3.15"
 dependencies = ["numpy"]
-license-files = ["LICENSE"]
+license = "LicenseRef-MITNC-1.0 AND MIT"
+license-files = ["LICENSE", "LICENSE-MIT"]
 
 [project.urls]
 Repository = "https://github.com/bigbag/depthai-k3"
